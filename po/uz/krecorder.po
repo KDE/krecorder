@@ -1,0 +1,312 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: krecorder\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-25 01:30+0000\n"
+"PO-Revision-Date: 2026-12-14 17:44+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: audiorecorder.cpp:230
+#, kde-format
+msgid "Default file format"
+msgstr "Andoza fayl formati"
+
+#: audiorecorder.cpp:244
+#, kde-format
+msgid "Default audio codec"
+msgstr "Andoza audio kodek"
+
+#: contents/ui/DefaultPage.qml:21 contents/ui/PlayerPage.qml:28
+#: contents/ui/RecordingListPage.qml:47
+#: contents/ui/settings/SettingsDialog.qml:14
+#: contents/ui/settings/SettingsPage.qml:14
+#: contents/ui/settings/SettingsWindow.qml:13
+#, kde-format
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: contents/ui/DefaultPage.qml:30
+#, kde-format
+msgid "Play a recording, or record a new one"
+msgstr "Yozuvni ijro eting yoki yangisini yozib oling"
+
+#: contents/ui/DefaultPage.qml:30
+#, kde-format
+msgid "Record a new recording"
+msgstr "Yangi yozuv yozib oliş"
+
+#: contents/ui/Main.qml:24
+#, kde-format
+msgid "Recorder"
+msgstr "Yozuvçi"
+
+#: contents/ui/PlayerPage.qml:20
+#, kde-format
+msgid "Player"
+msgstr "Ijroçi"
+
+#: contents/ui/PlayerPage.qml:51
+#, kde-format
+msgid "Recorded on %1"
+msgstr "%1 da yozib olingan"
+
+#: contents/ui/PlayerPage.qml:77 contents/ui/RecordPage.qml:124
+#, kde-format
+msgid "Pause"
+msgstr "Pauza"
+
+#: contents/ui/PlayerPage.qml:77
+#, kde-format
+msgid "Play"
+msgstr "Ijro etiş"
+
+#: contents/ui/PlayerPage.qml:87
+#, kde-format
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: contents/ui/RecordingListDelegate.qml:73
+#, kde-format
+msgid "Export to location"
+msgstr "Joyga eksport qiliş"
+
+#: contents/ui/RecordingListDelegate.qml:81
+#, kde-format
+msgid "Rename"
+msgstr "Nomini özgartiriş"
+
+#: contents/ui/RecordingListDelegate.qml:89
+#, kde-format
+msgid "Move to trash"
+msgstr "Çiqindilar qutisiga taşlaş"
+
+#: contents/ui/RecordingListPage.qml:24
+#, kde-format
+msgid "Recordings"
+msgstr "Yozuvlar"
+
+#: contents/ui/RecordingListPage.qml:39
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: contents/ui/RecordingListPage.qml:53
+#, kde-format
+msgid "Record"
+msgstr "Yoziş"
+
+#: contents/ui/RecordingListPage.qml:95
+#, kde-format
+msgid "No recordings"
+msgstr "Yozuvlar yöq"
+
+#: contents/ui/RecordingListPage.qml:130
+#, kde-format
+msgid "Select a location to save recording %1"
+msgstr "%1 yozuvini saqlaş uçun joyni tanlang"
+
+#: contents/ui/RecordingListPage.qml:140
+#, kde-format
+msgid "Saved recording to %1"
+msgstr "Yozuv %1 manziliga saqlandi"
+
+#: contents/ui/RecordingListPage.qml:151
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export to Location"
+msgstr "Joyga eksport qiliş"
+
+#: contents/ui/RecordingListPage.qml:156
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: contents/ui/RecordingListPage.qml:164
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Move to Trash"
+msgstr "Çiqindilar qutisiga taşlaş"
+
+#: contents/ui/RecordingListPage.qml:193
+#, kde-format
+msgctxt "@action:button"
+msgid "Move"
+msgstr "Köçiriş"
+
+#: contents/ui/RecordingListPage.qml:197
+#, kde-format
+msgid "Move %1 to trash"
+msgstr "%1 ni çiqindilar qutisiga taşlaş"
+
+#: contents/ui/RecordingListPage.qml:210
+#, kde-format
+msgid ""
+"Are you sure you want to move the recording %1 to trash?<br/>It can be "
+"restored later."
+msgstr ""
+"Haqiqatan ham %1 yozuvini çiqindilar qutisiga taşlamoqçimisiz?<br/>Uni "
+"keyinroq tiklaş mumkin."
+
+#: contents/ui/RecordingListPage.qml:219
+#, kde-format
+msgid "Rename %1"
+msgstr "%1 nomini özgartiriş"
+
+#: contents/ui/RecordingListPage.qml:231 contents/ui/RecordPage.qml:241
+#, kde-format
+msgid "Name:"
+msgstr "Nomi:"
+
+#: contents/ui/RecordingListPage.qml:236
+#, kde-format
+msgid "Location:"
+msgstr "Joylaşuvi:"
+
+#: contents/ui/RecordPage.qml:22
+#, kde-format
+msgid "Record Audio"
+msgstr "Audio yoziş"
+
+#: contents/ui/RecordPage.qml:124
+#, kde-format
+msgid "Continue"
+msgstr "Davom etiş"
+
+#: contents/ui/RecordPage.qml:148
+#, kde-format
+msgid "Paused"
+msgstr "Töxtatilgan"
+
+#: contents/ui/RecordPage.qml:183
+#, kde-format
+msgid "Save Recording"
+msgstr "Yozuvni saqlaş"
+
+#: contents/ui/RecordPage.qml:202
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: contents/ui/RecordPage.qml:223
+#, kde-format
+msgid "Save recording"
+msgstr "Yozuvni saqlaş"
+
+#: contents/ui/RecordPage.qml:242
+#, kde-format
+msgid "Name (optional)"
+msgstr "Nomi (ixtiyoriy)"
+
+#: contents/ui/RecordPage.qml:246
+#, kde-format
+msgid "Storage Folder:"
+msgstr "Saqlaş jildi:"
+
+#: contents/ui/settings/SettingsComponent.qml:34
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: contents/ui/settings/SettingsComponent.qml:40
+#, kde-format
+msgid "About"
+msgstr "Haqida"
+
+#: contents/ui/settings/SettingsComponent.qml:58
+#, kde-format
+msgid "Audio Input"
+msgstr "Audio kirişi"
+
+#: contents/ui/settings/SettingsComponent.qml:131
+#, kde-format
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: contents/ui/settings/SettingsComponent.qml:138
+#, kde-format
+msgid "Audio Codec"
+msgstr "Audio kodek"
+
+#: contents/ui/settings/SettingsComponent.qml:173
+#, kde-format
+msgid "Container Format"
+msgstr "Konteyner formati"
+
+#: contents/ui/settings/SettingsComponent.qml:208
+#, kde-format
+msgid "Audio Quality"
+msgstr "Audio sifati"
+
+#: contents/ui/settings/SettingsComponent.qml:209
+#, kde-format
+msgid "Lowest"
+msgstr "Eng past"
+
+#: contents/ui/settings/SettingsComponent.qml:209
+#, kde-format
+msgid "Low"
+msgstr "Past"
+
+#: contents/ui/settings/SettingsComponent.qml:209
+#, kde-format
+msgid "Medium"
+msgstr "Örtaça"
+
+#: contents/ui/settings/SettingsComponent.qml:209
+#, kde-format
+msgid "High"
+msgstr "Yuqori"
+
+#: contents/ui/settings/SettingsComponent.qml:209
+#, kde-format
+msgid "Highest"
+msgstr "Eng yuqori"
+
+#: contents/ui/settings/SettingsComponent.qml:210
+#, kde-format
+msgid "Higher audio quality also increases file size."
+msgstr "Yuqoriroq audio sifati fayl hajmini ham oşiradi."
+
+#: contents/ui/settings/SettingsComponent.qml:235
+#, kde-format
+msgid ""
+"Some combinations of codecs and container formats may not be compatible."
+msgstr ""
+"Kodeklar va konteyner formatlarining ayrim birikmalari mos kelmasligi mumkin."
+
+#: main.cpp:54
+#, kde-format
+msgid "© 2020-2024 KDE Community"
+msgstr "© 2020–2024 KDE hamjamiyati"
+
+#: main.cpp:55
+#, kde-format
+msgid "Devin Lin"
+msgstr "Devin Lin"
+
+#: main.cpp:56
+#, kde-format
+msgid "Jonah Brüchert"
+msgstr "Jonah Brüchert"
