@@ -48,6 +48,7 @@
   <name xml:lang="tr">Kayıtçı</name>
   <name xml:lang="ug">خاتىرىلىگۈچ</name>
   <name xml:lang="uk">Записувач</name>
+  <name xml:lang="uz">Yozuvçi</name>
   <name xml:lang="zh-CN">录音机</name>
   <name xml:lang="zh-TW">錄音</name>
   <summary>Audio recorder</summary>
@@ -89,6 +90,7 @@
   <summary xml:lang="sv">Ljudinspelare</summary>
   <summary xml:lang="tr">Ses Kaydedicisi</summary>
   <summary xml:lang="uk">Записувач звукових даних</summary>
+  <summary xml:lang="uz">Audio yozuvçi</summary>
   <summary xml:lang="zh-CN">录音工具</summary>
   <summary xml:lang="zh-TW">錄音工具</summary>
   <recommends>
@@ -142,6 +144,7 @@
     <p xml:lang="sv">Recorder är ett enkelt ljudinspelningsprogram för flera plattformar.</p>
     <p xml:lang="tr">Kayıtçı; yalın, çok platformlu bir ses kayıt uygulamasıdır.</p>
     <p xml:lang="uk">«Записувач» є простою програмою для запису звукових даних, яка може працювати на багатьох програмних платформах.</p>
+    <p xml:lang="uz">Yozuvçi — sodda, kross-platforma audio yoziş ilovasi.</p>
     <p xml:lang="zh-CN">Recorder 是一款简单、跨平台的录音应用。</p>
     <p xml:lang="zh-TW">錄音是一個簡潔、跨平台的錄音應用程式。</p>
   </description>
@@ -195,6 +198,7 @@
       <caption xml:lang="sv">Översikt över inspelningar</caption>
       <caption xml:lang="tr">Kayıtların genel görünümü</caption>
       <caption xml:lang="uk">Огляд записів</caption>
+      <caption xml:lang="uz">Yozuvlar şarhi</caption>
       <caption xml:lang="zh-CN">录音概览</caption>
       <caption xml:lang="zh-TW">錄音的概覽</caption>
       <image>https://plasma-mobile.org/2022/11/30/plasma-mobile-gear-22-11/krecorder-1.png</image>
@@ -235,6 +239,7 @@
       <caption xml:lang="sv">Spelar in med Inspelare</caption>
       <caption xml:lang="tr">K Kayıtçı ile kayıt</caption>
       <caption xml:lang="uk">Записування за допомогою KRecorder</caption>
+      <caption xml:lang="uz">KRecorder bilan yoziş</caption>
       <caption xml:lang="zh-CN">使用 KRecorder 录音</caption>
       <caption xml:lang="zh-TW">利用 KRecorder 進行錄音</caption>
       <image>https://plasma-mobile.org/2022/11/30/plasma-mobile-gear-22-11/krecorder-2.png</image>
@@ -275,6 +280,7 @@
       <caption xml:lang="sv">Lyssnar på inspelningar med Inspelare</caption>
       <caption xml:lang="tr">Kayıtları K Kayıtçı ile dinleyin</caption>
       <caption xml:lang="uk">Прослуховування записів за допомогою KRecorder</caption>
+      <caption xml:lang="uz">KRecorder bilan yozuvlarni tinglaş</caption>
       <caption xml:lang="zh-CN">使用 KRecorder 聆听录音</caption>
       <caption xml:lang="zh-TW">利用 KRecorder 聆聽錄音</caption>
       <image>https://plasma-mobile.org/2022/11/30/plasma-mobile-gear-22-11/krecorder-3.png</image>
@@ -315,6 +321,7 @@
       <caption xml:lang="sv">Inställning av Inspelare</caption>
       <caption xml:lang="tr">K Kayıtçı ayarları</caption>
       <caption xml:lang="uk">Параметри роботи KRecorder</caption>
+      <caption xml:lang="uz">KRecorder sozlamalari</caption>
       <caption xml:lang="zh-CN">KRecorder 的设置</caption>
       <caption xml:lang="zh-TW">KRecorder 的設定</caption>
       <image>https://plasma-mobile.org/2022/11/30/plasma-mobile-gear-22-11/krecorder-4.png</image>
@@ -407,6 +414,7 @@
           <li xml:lang="sv">Förbättringar av användargränssnitt och felrättningar</li>
           <li xml:lang="tr">Kullanıcı arayüzü iyileştirmeleri ve hata düzeltmeleri</li>
           <li xml:lang="uk">Удосконалення інтерфейсу користувача і виправлення вад</li>
+          <li xml:lang="uz">Foydalanuvçi interfeysi yaxşilanişlari va xatolar tuzatilişi</li>
           <li xml:lang="zh-CN">用户界面改进和程序缺陷修复</li>
           <li xml:lang="zh-TW">使用者介面改善與錯誤修正</li>
         </ul>
@@ -444,6 +452,7 @@
           <li xml:lang="sv">Förbättringar av användargränssnitt och felrättningar.</li>
           <li xml:lang="tr">Kullanıcı arayüzü iyileştirmeleri ve hata düzeltmeleri</li>
           <li xml:lang="uk">Удосконалення інтерфейсу користувача і виправлення вад.</li>
+          <li xml:lang="uz">Foydalanuvçi interfeysi yaxşilanişlari va xatolar tuzatilişi.</li>
           <li xml:lang="zh-CN">用户界面改进和程序缺陷修复。</li>
           <li xml:lang="zh-TW">使用者介面改善與錯誤修正。</li>
         </ul>
@@ -481,6 +490,7 @@
           <li xml:lang="sv">Förbättringar av användargränssnitt och felrättningar.</li>
           <li xml:lang="tr">Kullanıcı arayüzü iyileştirmeleri ve hata düzeltmeleri</li>
           <li xml:lang="uk">Удосконалення інтерфейсу користувача і виправлення вад.</li>
+          <li xml:lang="uz">Foydalanuvçi interfeysi yaxşilanişlari va xatolar tuzatilişi.</li>
           <li xml:lang="zh-CN">用户界面改进和程序缺陷修复。</li>
           <li xml:lang="zh-TW">使用者介面改善與錯誤修正。</li>
         </ul>
@@ -517,6 +527,7 @@
         <p xml:lang="tr">Değişiklikler:</p>
         <p xml:lang="ug">ئۆزگىرىش:</p>
         <p xml:lang="uk">Зміни:</p>
+        <p xml:lang="uz">Özgarişlar:</p>
         <p xml:lang="zh-CN">更改：</p>
         <p xml:lang="zh-TW">變更：</p>
         <ul>
@@ -547,6 +558,7 @@
           <li xml:lang="sv">Rätta rättigheter för ljudinspelning på Android</li>
           <li xml:lang="tr">Android üzerindeki ses kayıt izinleri düzeltildi.</li>
           <li xml:lang="uk">Виправлено права доступу до записів звуку у android</li>
+          <li xml:lang="uz">Android da audio yoziş ruxsatlari tuzatildi</li>
           <li xml:lang="zh-CN">修复安卓系统上的音频录制权限</li>
           <li xml:lang="zh-TW">修正 Android 上的音訊錄製權限</li>
         </ul>
@@ -587,6 +599,7 @@
         <p xml:lang="tr">Değişiklikler:</p>
         <p xml:lang="ug">ئۆزگىرىش:</p>
         <p xml:lang="uk">Зміни:</p>
+        <p xml:lang="uz">Özgarişlar:</p>
         <p xml:lang="zh-CN">更改：</p>
         <p xml:lang="zh-TW">變更：</p>
         <ul>
@@ -617,6 +630,7 @@
           <li xml:lang="sv">Ange reservtema så det ser konsekvent ut i andra omgivningar än Plasma</li>
           <li xml:lang="tr">Plasma dışı ortamlarda tutarlı görünmek için yedek tema belirtildi.</li>
           <li xml:lang="uk">Визначено резервну тему для сумісного вигляду у середовищах поза Плазмою</li>
+          <li xml:lang="uz">Plasma bölmagan muhitlarda bir xil köriniş uçun zaxira mavzu belgilandi</li>
           <li xml:lang="zh-CN">指定备用主题以在非 Plasma 环境中保持一致性</li>
           <li xml:lang="zh-TW">指定備用主題以在 Plasma 外的環境也有一致的外觀</li>
         </ul>
@@ -654,6 +668,7 @@
         <p xml:lang="tr">Değişiklikler:</p>
         <p xml:lang="ug">ئۆزگىرىش:</p>
         <p xml:lang="uk">Зміни:</p>
+        <p xml:lang="uz">Özgarişlar:</p>
         <p xml:lang="zh-CN">更改：</p>
         <p xml:lang="zh-TW">變更：</p>
         <ul>
@@ -684,6 +699,7 @@
           <li xml:lang="sv">Använd konsekventa stapelhöjder för inspelnings- och uppspelningsvyer</li>
           <li xml:lang="tr">Kayıt ve oynatma görünümleri için tutarlı çubuk yükseklikleri kullanıldı.</li>
           <li xml:lang="uk">Використано сумісні висоти панелей для панелей запису і відтворення</li>
+          <li xml:lang="uz">Yoziş va ijro etiş körinişlari uçun bir xil ustun balandliklari qöllanildi</li>
           <li xml:lang="zh-CN">在录制和播放视图中使用一致的音量条高度</li>
           <li xml:lang="zh-TW">修正錄音與播放畫面中工具列高度不同的問題</li>
           <li>Fixed no audio causing bars to not be created at all</li>
@@ -713,6 +729,7 @@
           <li xml:lang="sv">Rätta så att staplar som inte orsakar ljud inte skapas alls</li>
           <li xml:lang="tr">Ses olmamasının çubukların hiç oluşturulmamasına neden olması düzeltildi.</li>
           <li xml:lang="uk">Виправлено помилку, пов'язану із тим, що без звукових даних програма взагалі не створювала панелей рівнів</li>
+          <li xml:lang="uz">Audio bölmaganda ustunlar umuman yaratilmasligi xatosi tuzatildi</li>
           <li xml:lang="zh-CN">修复没有声音时会导致音量条不被创建的问题</li>
           <li xml:lang="zh-TW">修正無音訊時工具列完全不會被建立的問題</li>
           <li>Enable qml debugging when compiled in debug mode</li>
@@ -742,6 +759,7 @@
           <li xml:lang="sv">Aktivera qml-felsökning vid kompilering i felsökningsläge</li>
           <li xml:lang="tr">Hata ayıklama kipinde derlendiğinde QML hata ayıklaması etkinleştirildi.</li>
           <li xml:lang="uk">Уможливлено діагностику qml, якщо програму зібрано у діагностичному режимі</li>
+          <li xml:lang="uz">Sozlaş rejimida kompilyatsiya qilinganda QML sozlaşi yoqildi</li>
           <li xml:lang="zh-CN">在调试模式下编译时启用 QML 调试</li>
           <li xml:lang="zh-TW">以除錯模式編譯時也啟用 QML 除錯</li>
         </ul>
